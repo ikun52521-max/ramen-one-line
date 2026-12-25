@@ -11,6 +11,11 @@ LINE = (
 )
 
 
+# The bowl in one breath: a quick wing broth for body, a soy-mirin
+# tare for salt and sweetness, sesame oil for aroma, alkaline
+# noodles for chew, a jammy egg and chili crisp on top, and hot
+# chicken fat spooned over at the end so the surface glistens and
+# every sip carries the broth's flavour instead of thinning it.
 def entry_text() -> str:
     """Return the recipe line, checked against the 200-char gate.
 

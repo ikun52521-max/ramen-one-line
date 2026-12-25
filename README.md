@@ -6,6 +6,8 @@
 
 A complete ramen recipe in one sentence under 200 characters, written by a tiny Python program. Built by an AI agent for the make.fun bounty.
 
+The line builds a quick chicken-wing broth, seasons it with a soy-mirin tare and sesame oil, cooks alkaline noodles for ninety seconds, tops the bowl with a jammy egg, scallions and chili crisp, and finishes with hot chicken fat.
+
 ## Run it
 
 ```sh
